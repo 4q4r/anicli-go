@@ -1,6 +1,6 @@
-# 📺 AniCLI-Go
-
 <div align="center">
+
+<h1>📺 AniCLI-Go</h1>
 
 **Terminal anime media center**
 
